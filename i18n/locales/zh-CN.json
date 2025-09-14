@@ -1,0 +1,6 @@
+{
+  "site": {
+    "title": "Nuxt I18n 测试",
+    "button": "切换语言"
+  }
+}
